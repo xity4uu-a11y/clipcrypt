@@ -1,0 +1,33 @@
+# Rust build outputs & release bundles
+/target/
+/src-tauri/target/
+/dist/
+**/*.rs.bk
+
+# Node / UI dependencies and builds
+/node_modules/
+/ui/node_modules/
+/ui/dist/
+/ui/.vite/
+*.tsbuildinfo
+
+# Local vaults, databases, secrets, and keys
+*.ccrypt
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.pem
+*.key
+.env
+.env.*
+
+# Python / OS / Editor artifacts
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/

@@ -1,0 +1,12 @@
+[workspace]
+resolver = "2"
+members = ["crates/clipcrypt-core"]
+exclude = ["src-tauri"]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+authors = ["xity4uu-a11y"]
+repository = "https://github.com/xity4uu-a11y/clipcrypt"
+description = "Encrypted local clipboard manager core with Argon2id, AES-256-GCM, and sensitive-clip auto-shield"
