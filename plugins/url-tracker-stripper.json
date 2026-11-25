@@ -1,0 +1,26 @@
+{
+  "id": "url-tracker-stripper",
+  "name": "URL Tracking Parameter Stripper",
+  "version": "1.0.0",
+  "description": "Removes marketing and click-tracking query parameters such as utm_*, fbclid, gclid, and msclkid while preserving functional query arguments and fragments.",
+  "author": "xity4uu-a11y",
+  "enabled": true,
+  "category": "privacy",
+  "hooks": ["on_copy", "on_store"],
+  "permissions": ["read_clip", "transform_clip"],
+  "config": {
+    "strip_utm": true,
+    "preserve_fragment": true,
+    "extra_params": [
+      "fbclid",
+      "gclid",
+      "dclid",
+      "msclkid",
+      "mc_cid",
+      "mc_eid",
+      "igshid",
+      "ref_src",
+      "twclid"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "json-pretty-formatter",
+  "name": "JSON Pretty Formatter",
+  "version": "1.0.0",
+  "description": "Formats minified JSON clipboard payloads with deterministic 2-space indentation before paste or preview.",
+  "author": "xity4uu-a11y",
+  "enabled": true,
+  "category": "formatter",
+  "hooks": ["on_format", "on_paste"],
+  "permissions": ["read_clip", "transform_clip"],
+  "config": {
+    "indent_spaces": 2,
+    "sort_keys": false,
+    "max_bytes": 524288
+  }
+}

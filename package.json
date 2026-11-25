@@ -1,0 +1,26 @@
+{
+  "name": "create-clipcrypt",
+  "version": "1.0.0",
+  "description": "1-click initializer and workspace tooling for ClipCrypt encrypted local clipboard manager",
+  "type": "module",
+  "license": "MIT",
+  "author": "xity4uu-a11y",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xity4uu-a11y/clipcrypt.git"
+  },
+  "bin": {
+    "create-clipcrypt": "./bin/create-clipcrypt.mjs"
+  },
+  "scripts": {
+    "validate:plugins": "node scripts/validate-plugins.mjs",
+    "init:clipcrypt": "node bin/create-clipcrypt.mjs",
+    "ui:dev": "npm --prefix ui run dev",
+    "ui:typecheck": "npm --prefix ui run typecheck",
+    "ui:test": "npm --prefix ui run test",
+    "ui:build": "npm --prefix ui run build"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

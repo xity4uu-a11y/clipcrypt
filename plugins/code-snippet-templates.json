@@ -1,0 +1,30 @@
+{
+  "id": "code-snippet-templates",
+  "name": "Developer Code Snippet Templates",
+  "version": "1.0.0",
+  "description": "Provides starter developer snippets for quick pinning in the Spotlight clipboard picker.",
+  "author": "xity4uu-a11y",
+  "enabled": true,
+  "category": "snippets",
+  "hooks": ["on_store", "on_paste"],
+  "permissions": ["register_snippet"],
+  "config": {
+    "templates": [
+      {
+        "title": "Git Interactive Rebase Last 3",
+        "content": "git rebase -i HEAD~3",
+        "tag": "code"
+      },
+      {
+        "title": "Cargo Release Check & Clippy",
+        "content": "cargo clippy --all-targets -- -D warnings && cargo test",
+        "tag": "code"
+      },
+      {
+        "title": "cURL JSON Health Probe",
+        "content": "curl -fsSL -H \"Accept: application/json\" http://127.0.0.1:8080/health",
+        "tag": "code"
+      }
+    ]
+  }
+}

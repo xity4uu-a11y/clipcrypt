@@ -1,0 +1,20 @@
+{
+  "id": "sensitive-app-blocklist",
+  "name": "Password Manager App Blocklist",
+  "version": "1.0.0",
+  "description": "Ignores clipboard events originating from trusted local password managers and secret vaults so master credentials never touch history.",
+  "author": "xity4uu-a11y",
+  "enabled": true,
+  "category": "security",
+  "hooks": ["on_copy"],
+  "permissions": ["block_app"],
+  "config": {
+    "case_insensitive": true,
+    "blocked_apps": [
+      "1Password",
+      "Bitwarden",
+      "KeePassXC",
+      "vault-zero"
+    ]
+  }
+}

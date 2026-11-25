@@ -1,0 +1,22 @@
+[package]
+name = "clipcrypt-desktop"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+authors = ["xity4uu-a11y"]
+description = "Tauri v2 desktop shell for ClipCrypt encrypted local clipboard manager"
+
+[lib]
+name = "clipcrypt_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["std", "serde"] }
+clipcrypt-core = { path = "../crates/clipcrypt-core" }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tauri = { version = "2", features = [] }
+tauri-plugin-global-shortcut = "2"
