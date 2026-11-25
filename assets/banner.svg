@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-label="ClipCrypt encrypted local clipboard manager banner">
+  <rect x="0" y="0" width="960" height="220" rx="16" fill="#f5f5f7" />
+  <rect x="16" y="16" width="928" height="188" rx="12" fill="#ffffff" stroke="#e2e2e7" stroke-width="1" />
+
+  <!-- Subtle left emblem -->
+  <rect x="48" y="64" width="64" height="64" rx="14" fill="#fbfbfd" stroke="#d2d2d7" stroke-width="1.2" />
+  <rect x="67" y="92" width="26" height="19" rx="4" fill="none" stroke="#1d1d1f" stroke-width="2" />
+  <path d="M73 92v-5a7 7 0 0 1 14 0v5" fill="none" stroke="#1d1d1f" stroke-width="2" stroke-linecap="round" />
+  <circle cx="80" cy="101.5" r="2" fill="#0071e3" />
+
+  <!-- Wordmark and subtitle -->
+  <text x="134" y="96" fill="#1d1d1f" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="34" font-weight="600" letter-spacing="-0.8">clipcrypt</text>
+  <text x="134" y="124" fill="#515154" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-size="15" font-weight="400">Encrypted local clipboard history and secret-safe snippet manager.</text>
+
+  <!-- Minimalist specification pills -->
+  <g font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">
+    <rect x="134" y="144" width="174" height="26" rx="6" fill="#f0f0f3" stroke="#e2e2e7" stroke-width="1" />
+    <text x="146" y="161" fill="#1d1d1f">Argon2id + AES-256-GCM</text>
+
+    <rect x="318" y="144" width="142" height="26" rx="6" fill="#fdf6e7" stroke="#e9d8b3" stroke-width="1" />
+    <text x="330" y="161" fill="#9a6700">30s Secret Auto-TTL</text>
+
+    <rect x="470" y="144" width="152" height="26" rx="6" fill="#ebf6ef" stroke="#c7e6d2" stroke-width="1" />
+    <text x="482" y="161" fill="#1f7a4c">URL Tracker Stripper</text>
+
+    <rect x="632" y="144" width="132" height="26" rx="6" fill="#ebf4ff" stroke="#c6dfff" stroke-width="1" />
+    <text x="644" y="161" fill="#005bb5">Rust + Tauri v2</text>
+  </g>
+
+  <!-- Right subtle version tag -->
+  <rect x="852" y="42" width="64" height="24" rx="12" fill="#f5f5f7" stroke="#e2e2e7" stroke-width="1" />
+  <text x="884" y="58" text-anchor="middle" fill="#515154" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">v1.0.0</text>
+</svg>

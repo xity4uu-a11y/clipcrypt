@@ -1,0 +1,48 @@
+name: ClipCrypt CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  rust-core:
+    name: Rust Core Tests & Clippy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy
+      - name: Run unit tests
+        run: cargo test -p clipcrypt-core -- --nocapture
+      - name: Run clippy with warnings denied
+        run: cargo clippy -p clipcrypt-core --all-targets -- -D warnings
+      - name: Build release binary
+        run: cargo build --release -p clipcrypt-core
+      - name: Validate plugin manifests via CLI
+        run: ./target/release/clipcrypt validate-plugins --dir plugins
+
+  plugins-and-ui:
+    name: Plugin Schema & React UI
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate bundled plugin manifests
+        run: node scripts/validate-plugins.mjs
+      - name: Install UI dependencies
+        working-directory: ui
+        run: npm ci || npm install
+      - name: Typecheck UI
+        working-directory: ui
+        run: npm run typecheck
+      - name: Run UI tests
+        working-directory: ui
+        run: npm test
+      - name: Build UI bundle
+        working-directory: ui
+        run: npm run build

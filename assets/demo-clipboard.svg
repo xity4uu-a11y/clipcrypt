@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="ClipCrypt Spotlight picker interface preview">
+  <rect x="0" y="0" width="960" height="520" rx="16" fill="#f5f5f7" />
+
+  <!-- Outer window -->
+  <rect x="28" y="24" width="904" height="472" rx="14" fill="#ffffff" stroke="#dcdce1" stroke-width="1" />
+
+  <!-- Topbar -->
+  <path d="M28 38a14 14 0 0 1 14-14h876a14 14 0 0 1 14 14v34H28V38Z" fill="#fbfbfd" />
+  <line x1="28" y1="72" x2="932" y2="72" stroke="#e8e8ed" stroke-width="1" />
+
+  <rect x="46" y="38" width="22" height="22" rx="6" fill="#ffffff" stroke="#d2d2d7" stroke-width="1" />
+  <rect x="52" y="48" width="10" height="7" rx="1.5" fill="none" stroke="#1d1d1f" stroke-width="1.3" />
+  <path d="M54.5 48v-2a2.5 2.5 0 0 1 5 0v2" fill="none" stroke="#1d1d1f" stroke-width="1.3" />
+  <text x="78" y="53" fill="#1d1d1f" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="13.5" font-weight="600">ClipCrypt</text>
+  <rect x="150" y="39" width="98" height="20" rx="10" fill="#ebf6ef" />
+  <text x="199" y="52.5" text-anchor="middle" fill="#1f7a4c" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="10.5" font-weight="600">Vault Encrypted</text>
+
+  <rect x="752" y="37" width="76" height="24" rx="6" fill="#ffffff" stroke="#e2e2e7" stroke-width="1" />
+  <text x="790" y="53" text-anchor="middle" fill="#1d1d1f" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.5" font-weight="500">Capture</text>
+  <rect x="836" y="37" width="80" height="24" rx="6" fill="#ffffff" stroke="#e2e2e7" stroke-width="1" />
+  <text x="876" y="53" text-anchor="middle" fill="#1d1d1f" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.5" font-weight="500">Plugins (5)</text>
+
+  <!-- Search bar -->
+  <circle cx="54" cy="96" r="5.5" fill="none" stroke="#86868b" stroke-width="1.5" />
+  <line x1="58" y1="100" x2="62" y2="104" stroke="#86868b" stroke-width="1.5" stroke-linecap="round" />
+  <text x="74" y="101" fill="#1d1d1f" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="14">cargo</text>
+  <rect x="113" y="88" width="1.5" height="16" fill="#0071e3" />
+  <rect x="830" y="85" width="86" height="22" rx="5" fill="#f0f0f3" stroke="#e2e2e7" stroke-width="1" />
+  <text x="873" y="99.5" text-anchor="middle" fill="#515154" font-family="'JetBrains Mono', monospace" font-size="10.5">Ctrl+Shift+V</text>
+  <line x1="28" y1="120" x2="932" y2="120" stroke="#e8e8ed" stroke-width="1" />
+
+  <!-- Filter bar -->
+  <rect x="28" y="120" width="904" height="38" fill="#fbfbfd" />
+  <line x1="28" y1="158" x2="932" y2="158" stroke="#e8e8ed" stroke-width="1" />
+  <rect x="44" y="128" width="86" height="22" rx="5" fill="#ffffff" stroke="#e2e2e7" stroke-width="1" />
+  <text x="87" y="143" text-anchor="middle" fill="#1d1d1f" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.5" font-weight="500">History (6)</text>
+  <text x="188" y="143" text-anchor="middle" fill="#515154" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.5" font-weight="500">Pinned Snippets (2)</text>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="10.5" font-weight="500">
+    <rect x="652" y="129" width="38" height="20" rx="10" fill="#ebf4ff" stroke="#0071e3" stroke-width="1" />
+    <text x="671" y="142.5" text-anchor="middle" fill="#005bb5">All</text>
+    <rect x="696" y="129" width="44" height="20" rx="10" fill="none" stroke="#e2e2e7" stroke-width="1" />
+    <text x="718" y="142.5" text-anchor="middle" fill="#515154">Code</text>
+    <rect x="746" y="129" width="40" height="20" rx="10" fill="none" stroke="#e2e2e7" stroke-width="1" />
+    <text x="766" y="142.5" text-anchor="middle" fill="#515154">URL</text>
+    <rect x="792" y="129" width="44" height="20" rx="10" fill="none" stroke="#e2e2e7" stroke-width="1" />
+    <text x="814" y="142.5" text-anchor="middle" fill="#515154">JSON</text>
+    <rect x="842" y="129" width="46" height="20" rx="10" fill="none" stroke="#e2e2e7" stroke-width="1" />
+    <text x="865" y="142.5" text-anchor="middle" fill="#515154">Email</text>
+  </g>
+
+  <!-- Split pane divider -->
+  <line x1="418" y1="158" x2="418" y2="462" stroke="#e8e8ed" stroke-width="1" />
+
+  <!-- Left list: Row 1 (Selected Pinned Snippet) -->
+  <rect x="38" y="168" width="370" height="72" rx="9" fill="#edf5ff" stroke="#b9d6f8" stroke-width="1" />
+  <text x="52" y="191" fill="#1d1d1f" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12.5" font-weight="600">Cargo Release Check &amp; Clippy</text>
+  <rect x="348" y="178" width="48" height="18" rx="4" fill="#dbeaff" />
+  <text x="372" y="190.5" text-anchor="middle" fill="#005bb5" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="9.5" font-weight="600">PINNED</text>
+  <rect x="52" y="206" width="40" height="17" rx="4" fill="#e6ecf5" />
+  <text x="72" y="218" text-anchor="middle" fill="#515154" font-family="'JetBrains Mono', monospace" font-size="9.5">CODE</text>
+  <rect x="98" y="206" width="60" height="17" rx="4" fill="#e6ecf5" />
+  <text x="128" y="218" text-anchor="middle" fill="#515154" font-family="'JetBrains Mono', monospace" font-size="9.5">SNIPPET</text>
+  <rect x="164" y="206" width="62" height="17" rx="4" fill="#e6ecf5" />
+  <text x="195" y="218" text-anchor="middle" fill="#515154" font-family="'JetBrains Mono', monospace" font-size="9.5">TERMINAL</text>
+
+  <!-- Row 2 (Masked Ephemeral Secret with TTL) -->
+  <rect x="38" y="248" width="370" height="78" rx="9" fill="#ffffff" stroke="#ececf0" stroke-width="1" />
+  <text x="52" y="270" fill="#1d1d1f" font-family="'JetBrains Mono', monospace" font-size="11.5">[masked api_token (32 chars) | 24s TTL]</text>
+  <rect x="52" y="282" width="62" height="18" rx="4" fill="#fdf6e7" />
+  <text x="83" y="294.5" text-anchor="middle" fill="#9a6700" font-family="'JetBrains Mono', monospace" font-size="9.5" font-weight="600">24s TTL</text>
+  <rect x="120" y="282" width="76" height="18" rx="4" fill="#f0f0f3" />
+  <text x="158" y="294.5" text-anchor="middle" fill="#515154" font-family="'JetBrains Mono', monospace" font-size="9.5">API_TOKEN</text>
+  <rect x="52" y="310" width="342" height="3" rx="1.5" fill="#ececf0" />
+  <rect x="52" y="310" width="268" height="3" rx="1.5" fill="#c98810" />
+
+  <!-- Row 3 (URL with Trackers Stripped) -->
+  <rect x="38" y="334" width="370" height="68" rx="9" fill="#ffffff" stroke="#ececf0" stroke-width="1" />
+  <text x="52" y="357" fill="#1d1d1f" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12.5">https://docs.rs/aes-gcm/latest/aes_gcm/#usage</text>
+  <rect x="52" y="370" width="66" height="18" rx="4" fill="#ebf6ef" />
+  <text x="85" y="382.5" text-anchor="middle" fill="#1f7a4c" font-family="'JetBrains Mono', monospace" font-size="9.5" font-weight="600">CLEANED</text>
+  <rect x="124" y="370" width="34" height="18" rx="4" fill="#f0f0f3" />
+  <text x="141" y="382.5" text-anchor="middle" fill="#515154" font-family="'JetBrains Mono', monospace" font-size="9.5">URL</text>
+  <rect x="164" y="370" width="58" height="18" rx="4" fill="#f0f0f3" />
+  <text x="193" y="382.5" text-anchor="middle" fill="#515154" font-family="'JetBrains Mono', monospace" font-size="9.5">BROWSER</text>
+
+  <!-- Right Inspector Pane -->
+  <text x="440" y="191" fill="#1d1d1f" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="15.5" font-weight="600">Cargo Release Check &amp; Clippy</text>
+  <text x="440" y="211" fill="#86868b" font-family="'JetBrains Mono', monospace" font-size="11">ID 4a8d9c1f02  ·  Copies: 4  ·  Source: Terminal</text>
+
+  <rect x="782" y="174" width="64" height="28" rx="6" fill="#0071e3" />
+  <text x="814" y="192" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12" font-weight="500">Copy</text>
+  <rect x="854" y="174" width="58" height="28" rx="6" fill="#ffffff" stroke="#dcdce1" stroke-width="1" />
+  <text x="883" y="192" text-anchor="middle" fill="#1d1d1f" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12" font-weight="500">Unpin</text>
+
+  <rect x="440" y="230" width="472" height="156" rx="10" fill="#fbfbfd" stroke="#e6e6eb" stroke-width="1" />
+  <text x="458" y="260" fill="#1d1d1f" font-family="'JetBrains Mono', monospace" font-size="12.5">cargo clippy --all-targets -- -D warnings \</text>
+  <text x="458" y="282" fill="#1d1d1f" font-family="'JetBrains Mono', monospace" font-size="12.5">  &amp;&amp; cargo test -p clipcrypt-core</text>
+
+  <rect x="440" y="400" width="472" height="44" rx="8" fill="#fdf6e7" stroke="#ecd9ae" stroke-width="1" />
+  <text x="456" y="426" fill="#9a6700" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11.5" font-weight="500">Sensitive-Clip Auto-Shield active: 1Password, Bitwarden, KeePassXC, vault-zero blocked</text>
+
+  <!-- Status bar -->
+  <line x1="28" y1="462" x2="932" y2="462" stroke="#e8e8ed" stroke-width="1" />
+  <text x="46" y="483" fill="#86868b" font-family="'JetBrains Mono', monospace" font-size="10.5">Vault: Argon2id + AES-256-GCM AAD  ·  6 visible  ·  1 ephemeral</text>
+  <text x="914" y="483" text-anchor="end" fill="#86868b" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="11">Arrows to navigate  ·  Enter to copy</text>
+</svg>
